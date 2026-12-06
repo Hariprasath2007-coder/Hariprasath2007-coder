@@ -1,13 +1,20 @@
+
 ## 👋 Hi there, I'm Hari Prasath E!
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Hari+Prasath+E+%F0%9F%91%8B;Computer+Science+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%7C+Data+Science+%7C+Cybersecurity" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B33,100:2962FF&height=200&section=header&text=HARI%20PRASATH%20E&fontSize=40&fontColor=58A6FF&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Engineering%20Student&descSize=17&descAlignY=55" width="100%" />
 
-### `Building skills. Creating solutions. Growing every day.`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Aspiring+Software+Developer;Exploring+Artificial+Intelligence;Learning+Cybersecurity+%26+Cloud;Building+Skills+Through+Projects;Always+Learning.+Always+Growing." alt="Typing SVG" />
+
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hariprasath2007-coder)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hariprasath-eng)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Hariprasath2007-coder&style=for-the-badge&color=blueviolet" alt="Profile views" />
 
 </div>
 
@@ -32,7 +39,7 @@
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,c,java" />
+<img src="https://skillicons.dev/icons?i=python,c,java&theme=dark" />
 
 ### 🗄️ Database & Query Language
 
@@ -40,7 +47,7 @@
 
 ### 🔧 Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda&theme=dark" />
 
 ### 🔐 Cybersecurity
 
@@ -59,7 +66,7 @@
 
 ### ☁️ Cloud Computing & Automation
 
-<img src="https://skillicons.dev/icons?i=aws" />
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" />
 <img src="https://img.shields.io/badge/Cloud_Computing-FF9900?style=for-the-badge&logo=icloud&logoColor=white" />
 <img src="https://img.shields.io/badge/RPA-6C63FF?style=for-the-badge&logo=uipath&logoColor=white" />
 
@@ -96,13 +103,23 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hariprasath2007-coder&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Hariprasath2007-coder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariprasath2007-coder&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariprasath2007-coder&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Hariprasath2007-coder&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Hariprasath2007-coder&theme=tokyonight&hide_border=true&background=0D1117" />
+
+</div>
+
+---
+
+## 🐍 My Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Hariprasath2007-coder/Hariprasath2007-coder/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 
 </div>
 
@@ -122,12 +139,17 @@
 
 ## 🌱 Areas of Interest
 
-- Artificial Intelligence & Machine Learning
-- Cybersecurity & Ethical Hacking
-- Data Science & Analytics
-- Cloud Computing
-- Software Development
-- Automation & RPA
+<div align="center">
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Cybersecurity-2E8B57?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data_Science-3776AB?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloud_Computing-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Software_Development-0078D4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Automation-6C63FF?style=for-the-badge" />
+
+</div>
 
 ---
 
@@ -145,10 +167,10 @@
 
 <div align="center">
 
-### 💡 *"Consistency turns learning into expertise."*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Consistency+turns+learning+into+expertise.;Keep+Learning.+Keep+Building.+Keep+Growing." alt="Closing Animation" />
 
-<img src="https://komarev.com/ghpvc/?username=Hariprasath2007-coder&style=for-the-badge&color=blue" alt="Profile views" />
+### ⭐ Thanks for visiting my profile!
 
-### Thanks for visiting my profile! ⭐
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2962FF,50:161B33,100:0D1117&height=120&section=footer" width="100%" />
 
 </div>

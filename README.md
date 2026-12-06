@@ -103,9 +103,6 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Hariprasath2007-coder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariprasath2007-coder&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
@@ -125,79 +122,8 @@
 
 ---
 
-## 🚀 Featured Projects
 
-<div align="center">
-
-### 💻 Projects & Practical Work
-
-</div>
-
-<table>
-<tr>
-<td width="50%">
-
-### 🖼️ DIPT – Digital Image Processing
-
-**Technologies:** Python, OpenCV, Jupyter Notebook
-
-- Image enhancement and processing.
-- Brightness and contrast adjustment.
-- Edge detection and image thresholding.
-- Image morphology and object detection.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Status:** Practical experiments
-
-[View Repository](YOUR_DIPT_REPOSITORY_LINK)
-
-</td>
-<td width="50%">
-
-### 🤖 RPA – Automation Projects
-
-**Technologies:** UiPath, REST API, JSON
-
-- Automated tasks using UiPath.
-- REST API integration.
-- Weather data retrieval and processing.
-- JSON response handling.
-
-![UiPath](https://img.shields.io/badge/UiPath-FF6C37?style=flat-square&logo=uipath&logoColor=white)
-![API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
-
-**Status:** Practical experiments
-
-[View Repository](YOUR_RPA_REPOSITORY_LINK)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### ⛓️ Private Blockchain Network
-
-**Technologies:** Ethereum, Geth, Solidity
-
-- Local private blockchain setup.
-- Ethereum node configuration.
-- Account creation and block mining.
-- Exploring smart contract deployment.
-
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-
-**Status:** In Progress
-
-[View Repository](YOUR_BLOCKCHAIN_REPOSITORY_LINK)
-
-</td>
-<td width="50%">
-
-### 🌱 More Projects Coming Soon
+## 🌱 More Projects Coming Soon
 
 Currently improving my programming, software development and problem-solving skills.
 
